@@ -1,0 +1,216 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box
+}
+.nav{
+    
+    display: flex;
+    align-items: center;
+    background-color: rgba(243, 241, 241, 0.445);
+    justify-content: space-between;
+    padding: auto;
+    max-height: 60px;
+    overflow: hidden;   
+}
+
+.nav img{
+    width: 160px;
+    height: 39px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    margin-left: 20px;
+    
+}
+.nav ul{
+    display: flex;
+    list-style: none;
+    
+}
+
+.nav li{ 
+    padding: 20px;
+    
+  
+}
+.nav a{
+    text-decoration: none;
+    
+    transition: 0.2s;
+    color: rgb(36, 134, 134);
+    
+}
+.nav select{
+    border: none;
+    color: seagreen;
+}
+.nav a:hover {
+    background-color:rgb(243, 238, 238);
+    color: rgb(70, 68, 68);
+    border-radius: 10px;
+}
+.container{
+    display: flex;
+    height: 579px;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(255, 255, 255);
+    overflow: hidden;
+}
+.left{
+    flex: 1;
+    margin-left: 180px;
+}
+.left img{
+    width: 430px;
+    height: 300px;
+   
+}
+.right{
+    flex: 1;
+    width:400vw;
+    height: 570px;
+    align-items: center;
+    justify-content: center;
+}
+.right h1{
+    font-family: 'Open Sans', 'Helvetica Neue', sans-serif ;
+    color: rgb(19, 20, 20);
+    margin: 50px 0 20px 110px ;
+    padding-left: 10px;
+}
+.right input{
+    width: 330px;
+    height: 45px;
+    margin: 10px 0 10px 10px ;
+    border-radius: 5px;
+    border: 1px solid grey;
+    padding-left: 10px;
+}
+button{
+    width: 330px;
+    height: 45px;
+    margin: 10px 0 10px 10px ;
+    border-radius: 5px;
+    border: none;
+    background-color: rgb(0, 132, 255);
+    font-size: 16px;
+    cursor: pointer;
+    
+}
+button a{
+    text-decoration: none;
+    color: aliceblue;
+}
+
+button a:hover{
+    background-color: rgb(0, 178, 191);
+    
+}
+button:hover{
+    background-color: rgb(0, 178, 191);
+}
+.p1{
+    margin-left: 120px;
+}
+.app{
+    max-height: fit-content;
+    width: 360px;
+    margin: inherit;
+   
+    
+}
+.app ul{
+    display: flex;
+    list-style: none;
+    padding: 20px;
+    justify-content:space-between;
+    align-items: center;
+}
+.app li{
+    padding: 10px;
+    font-size: 14px;
+    
+}
+.app img{
+    display: block;
+    width: 45px;
+    height: 45px;
+    border-radius: 4px;
+    justify-content: center;
+    padding:8px ;
+    
+}
+
+.app a{
+    text-decoration: none;
+    color: rgb(83, 79, 79);
+}  
+.app a:hover{
+    color: rgb(7, 6, 6);
+    
+} 
+label{
+    cursor: pointer;
+}
+.p2{
+    margin-left: 70px;
+    font-size: 14px;
+    color: rgb(19, 18, 18);
+    margin-bottom: 50px;
+    
+}   
+.p2 a{
+    text-decoration: none;
+    color: rgb(0, 132, 255);
+}
+.p2 a:hover{
+    color: rgb(7, 102, 86);
+    text-decoration: underline;
+}
+.dw{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 20px;
+    width: 330px;
+    overflow: auto;
+}
+.dw ol{
+    list-style: none;
+    display: flex;
+    padding: 10px;
+    justify-content: space-between;
+    align-items: center;
+}
+.dw li{
+    font-size: 14px;
+    justify-content: space-between;
+    padding-left: 50px;
+}
+.dw a{
+    text-decoration: none;
+    color: rgb(2, 154, 255);
+}
+.dw a:hover{
+    color: rgb(7, 102, 86);
+    text-decoration: underline;
+}
+.dwn{
+    font-size: 16px;
+    color: rgb(20, 19, 19);
+    width: 330px;
+    padding: 10px;
+    margin-left: 20px;
+}
+.dwn a{
+    text-decoration: none;
+    color: rgb(2, 154, 255);
+}
+.dwn a:hover{
+    color: rgb(7, 102, 86);
+    text-decoration: underline;
+}
+footer{
+    text-align: left;
+}
